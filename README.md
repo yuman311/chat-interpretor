@@ -1,17 +1,28 @@
-# 🤖 Chat Code-Interpreter
+## Problem Statement
+You’ve to develop a Chat Code-Interpreter application using OpenAI APIs (gpt-3.5-turbo mainly). For UI you’ve to use Chainlit. Please don’t use LangChain or LlamaIndex or any such framework. Try to solve this using first principles and use the openai library in Python. The output should’ve the following things. Please don’t use the Assistants API as well.
+The input will be .csv files and some user message similar to what we’ve in ChatGPT code interpreter (advanced data analytics)
+Based on the message the assistant should write code and execute it.
+The user can even do general chit-chat so please be ready for that as well.
+Write reusable code and modules.
+The UI should be done using Chainlit strictly.
+To show the output create a GitHub repo with a Readme.md file
+Please add Dockerfile in the Github repo and take OPENAI_API_KEY as an environment variable so that we can run your code and check the output.
 
-A powerful AI-powered chat application that combines conversational AI with code execution capabilities, built using Chainlit and Google's Gemini 2.0 Flash model.
 
-## ✨ Features
+API Keys
+Please use LLMs like Gemini-2.5-Flash via Google AI Studio which has a daily free limit.
 
-- **🧠 AI Chat Interface**: Natural language conversations with Google Gemini 2.0 Flash
-- **📊 Data Analysis**: Upload CSV files and perform data analysis with AI-generated code
-- **📈 Visualizations**: Create charts, graphs, and plots automatically
-- **🔧 Code Execution**: Safe Python code execution environment
-- **📁 File Management**: Upload and process CSV files seamlessly
-- **🎨 Modern UI**: Clean and intuitive interface built with Chainlit
 
-## 🚀 Quick Start
+##  Features
+
+- ** AI Chat Interface**: Natural language conversations with Google Gemini 2.0 Flash
+- ** Data Analysis**: Upload CSV files and perform data analysis with AI-generated code
+- **Visualizations**: Create charts, graphs, and plots automatically
+- ** Code Execution**: Safe Python code execution environment
+- ** File Management**: Upload and process CSV files seamlessly
+- **Modern UI**: Clean and intuitive interface built with Chainlit
+
+## Quick Start
 
 ### Prerequisites
 
@@ -38,11 +49,11 @@ A powerful AI-powered chat application that combines conversational AI with code
 
 4. **Run the application**
    ```bash
-   chainlit run app.py --port 5000 --host 0.0.0.0
+   chainlit run app.py --port 3000 --host 0.0.0.0
    ```
 
 5. **Access the application**
-   Open your browser and navigate to `http://localhost:5000`
+   Open your browser and navigate to `http://localhost:3000`
 
 ## 🐳 Docker Deployment
 
@@ -56,11 +67,11 @@ A powerful AI-powered chat application that combines conversational AI with code
 2. **Run the container**
    ```bash
    
-   docker run -p 3000:3000 -e GOOGLE_API_KEY="AIzaSyCNZAmsqHP9Oiv3EkoN99sA589e1hxDUcU" chat-code-interpreter
+   docker run -p 3000:3000 -e GOOGLE_API_KEY="your_google_api_key_here" chat-code-interpreter
 
    ```
 3. **Access the application**
-   Navigate to `http://localhost:5000`
+   Navigate to `http://localhost:3000`
 
 ## 📊 Usage Examples
 
@@ -139,7 +150,7 @@ The application is built with a modular architecture:
 
 3. **Run in development mode**
    ```bash
-   chainlit run app.py -w --port 5000
+   chainlit run app.py -w --port 3000
    ```
 
 ### File Structure
@@ -156,58 +167,4 @@ chat-code-interpreter/
 └── uploads/              # Directory for uploaded files
 ```
 
-## 🎯 Use Cases
 
-- **Data Scientists**: Quick data exploration and visualization
-- **Students**: Learning data analysis and Python programming
-- **Analysts**: Rapid prototyping of data insights
-- **Researchers**: Interactive data investigation
-- **Educators**: Teaching data science concepts
-
-## 📚 API Documentation
-
-### Core Functions
-
-#### ChatHandler
-- `chat()`: Main chat interface
-- `generate_response()`: Generate AI responses
-- `extract_code_from_response()`: Extract Python code from AI responses
-
-#### CodeExecutor
-- `execute_code()`: Safely execute Python code
-- `capture_plots()`: Capture matplotlib visualizations
-
-#### FileProcessor
-- `save_uploaded_file()`: Save uploaded CSV files
-- `get_file_info()`: Get metadata about CSV files
-- `list_csv_files()`: List available datasets
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/new-feature`)
-3. Commit your changes (`git commit -am 'Add new feature'`)
-4. Push to the branch (`git push origin feature/new-feature`)
-5. Create a Pull Request
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 🆘 Support
-
-For support and questions:
-- Create an issue on GitHub
-- Check the documentation
-- Review the code examples
-
-## 🔄 Version History
-
-- **v1.0.0**: Initial release with basic chat and code execution
-- Features: AI chat, CSV upload, code execution, visualizations
-
----
-
-**Built with ❤️ using Chainlit and Google Gemini**
-
-<!-- AIzaSyCNZAmsqHP9Oiv3EkoN99sA589e1hxDUcU -->

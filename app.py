@@ -46,14 +46,14 @@ async def on_chat_start():
         return
     
     # Welcome message
-    welcome_msg = """# 🤖 Chat Code-Interpreter
+    welcome_msg = """# Chat Code-Interpreter
 
 Welcome! I'm your AI assistant that can help you with:
 
-📊 **Data Analysis**: Upload CSV files and ask me to analyze them
-📈 **Visualizations**: Create charts, graphs, and plots
-🧮 **Calculations**: Perform statistical analysis and computations
-💬 **General Chat**: Have conversations about anything
+ **Data Analysis**: Upload CSV files and ask me to analyze them
+ **Visualizations**: Create charts, graphs, and plots
+ **Calculations**: Perform statistical analysis and computations
+ **General Chat**: Have conversations about anything
 
 ## How to use:
 1. **Upload CSV files** using the attachment button
@@ -65,8 +65,6 @@ Welcome! I'm your AI assistant that can help you with:
 - "Create a histogram of the age column"
 - "What's the correlation between price and rating?"
 - "Plot a scatter chart of x vs y"
-
-Let's get started! 🚀
 """
     
     await cl.Message(content=welcome_msg).send()
